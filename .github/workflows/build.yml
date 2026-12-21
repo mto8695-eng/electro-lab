@@ -11,7 +11,7 @@ jobs:
           flutter-version: '3.24.0'
           channel: 'stable'
       - run: cp lib/main.dart /tmp/main.dart
-      - run: flutter create --project-name electro_lab --org com.example. Image
+      - run: flutter create --project-name electro_lab --org com.example .
       - run: cp /tmp/main.dart lib/main.dart
       - run: flutter build apk --release
       - uses: actions/upload-artifact@v4
